@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Emre Düzcan, a.k.a. Ledger — Systems, Security, AI, Embedded">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161B22" stroke-width="1"/>
+    </pattern>
+    <pattern id="grid-major" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#1B212B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base matte slate & technical grid -->
+  <rect width="1200" height="240" fill="#0E1116"/>
+  <rect width="1200" height="240" fill="url(#grid)"/>
+  <rect width="1200" height="240" fill="url(#grid-major)"/>
+
+  <!-- Outer 1px frame -->
+  <rect x="0.5" y="0.5" width="1199" height="239" fill="none" stroke="#232833" stroke-width="1"/>
+
+  <!-- Subtle instrument corner ticks -->
+  <path d="M 16 28 V 16 H 28 M 1172 16 H 1184 V 28 M 16 212 V 224 H 28 M 1172 224 H 1184 V 212" fill="none" stroke="#303846" stroke-width="1.25"/>
+
+  <!-- Top-left & top-right quiet calibration markings -->
+  <text x="56" y="42" fill="#596373" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2">PROFILE // DOC-01</text>
+  <line x1="196" y1="38" x2="1130" y2="38" stroke="#1D232E" stroke-width="1"/>
+  <rect x="1138" y="35" width="6" height="6" fill="#E86A17"/>
+
+  <!-- Left geometric 'L' monogram matching ledger.dev -->
+  <path d="M 56 76 H 80 V 148 H 120 V 168 H 56 Z" fill="#EEF1F4"/>
+  <rect x="56" y="177" width="64" height="3" fill="#E86A17"/>
+
+  <!-- Left-aligned typographic block -->
+  <text x="150" y="114" fill="#EEF1F4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="2">EMRE D&#220;ZCAN</text>
+  <text x="152" y="143" fill="#8B949E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="3.2">A.K.A. LEDGER</text>
+
+  <!-- Crisp amber focal rule -->
+  <rect x="152" y="162" width="112" height="3" fill="#E86A17"/>
+  <line x1="272" y1="163.5" x2="1144" y2="163.5" stroke="#232833" stroke-width="1"/>
+
+  <!-- Right-aligned quiet hardware-manual spec mark -->
+  <text x="1144" y="109" text-anchor="end" fill="#9AA4B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="2.2">SYSTEMS &#183; SECURITY &#183; AI &#183; EMBEDDED</text>
+  <text x="1144" y="137" text-anchor="end" fill="#596373" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2">SPEC 2026.12 // ANKARA, TR</text>
+
+  <!-- Bottom calibration footer line -->
+  <text x="56" y="206" fill="#596373" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.6">GITHUB.COM/LYKABLYAT</text>
+  <text x="1144" y="206" text-anchor="end" fill="#596373" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.6">LYKABLYAT.GITHUB.IO/LEDGER.DEV</text>
+</svg>
