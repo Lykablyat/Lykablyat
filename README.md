@@ -5,7 +5,7 @@
 
 <br />
 
-<a href="https://lykablyat.github.io/ledger.dev"><img src="https://img.shields.io/static/v1?label=&message=PORTFOLIO%20%26%20LIVE%20LAB%20%E2%86%97&color=E86A17&style=for-the-badge" alt="Portfolio & Live Lab" /></a>
+<a href="https://lykablyat.github.io/ledger.dev"><img src="https://img.shields.io/static/v1?label=&message=PORTFOLIO%20%26%20LIVE%20LAB%20%E2%86%97&color=E86A17&style=for-the-badge" alt="Portfolio & Workshop" /></a>
 &nbsp;
 <img src="https://img.shields.io/static/v1?label=BASE&message=KIRKLARELI%2C%20TR&color=161B22&labelColor=0D1117&style=for-the-badge" alt="Based in Kırklareli, TR" />
 &nbsp;
