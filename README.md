@@ -5,13 +5,13 @@
 
 <br />
 
-<a href="https://lykablyat.github.io/ledger.dev"><img src="https://img.shields.io/static/v1?label=&message=PORTFOLIO%20%26%20LIVE%20LAB%20%E2%86%97&color=E86A17&style=for-the-badge" alt="Portfolio & Workshop" /></a>
+<a href="https://byledger.github.io/ledger.dev"><img src="https://img.shields.io/static/v1?label=&message=PORTFOLIO%20%26%20LIVE%20LAB%20%E2%86%97&color=E86A17&style=for-the-badge" alt="Portfolio & Workshop" /></a>
 &nbsp;
 <img src="https://img.shields.io/static/v1?label=BASE&message=KIRKLARELI%2C%20TR&color=161B22&labelColor=0D1117&style=for-the-badge" alt="Based in Kırklareli, TR" />
 &nbsp;
-<a href="https://github.com/Lykablyat?tab=followers"><img src="https://img.shields.io/github/followers/Lykablyat?style=for-the-badge&label=FOLLOWERS&labelColor=161B22&color=E86A17" alt="GitHub Followers" /></a>
+<a href="https://github.com/byLedger?tab=followers"><img src="https://img.shields.io/github/followers/byLedger?style=for-the-badge&label=FOLLOWERS&labelColor=161B22&color=E86A17" alt="GitHub Followers" /></a>
 &nbsp;
-<a href="https://github.com/Lykablyat?tab=repositories"><img src="https://img.shields.io/github/stars/Lykablyat?style=for-the-badge&label=STARS&labelColor=161B22&color=E86A17&affiliations=OWNER" alt="GitHub Total Stars" /></a>
+<a href="https://github.com/byLedger?tab=repositories"><img src="https://img.shields.io/github/stars/byLedger?style=for-the-badge&label=STARS&labelColor=161B22&color=E86A17&affiliations=OWNER" alt="GitHub Total Stars" /></a>
 
 </div>
 
@@ -51,7 +51,7 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Lykablyat/aegis-bio">Aegis-Bio</a></h3>
+      <h3><a href="https://github.com/byLedger/aegis-bio">Aegis-Bio</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PUBLIC&color=E86A17&style=flat-square" alt="Public" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -61,7 +61,7 @@
       <p>NASA Space Apps 1st Place &amp; Global Nominee. Pure-Rust astronaut biometric telemetry suite (<code>egui</code>, <code>tokio</code>, <code>rusqlite</code>) compiling to desktop and mobile.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://lykablyat.github.io/ledger.dev">Spycom</a></h3>
+      <h3><a href="https://byledger.github.io/ledger.dev">Spycom</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PRIVATE%20%2F%20COMMERCIAL&color=262C36&style=flat-square" alt="Private / Commercial" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -73,7 +73,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://lykablyat.github.io/ledger.dev">ArcView</a></h3>
+      <h3><a href="https://byledger.github.io/ledger.dev">ArcView</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PRIVATE%20%2F%20COMMERCIAL&color=262C36&style=flat-square" alt="Private / Commercial" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -83,7 +83,7 @@
       <p>Pure-Rust IFC/BIM structural pre-check engine (<code>crates/engine</code>) and 3D Bevy/egui viewer (<code>crates/viewer</code>).</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://lykablyat.github.io/ledger.dev">Finance Ledger</a></h3>
+      <h3><a href="https://byledger.github.io/ledger.dev">Finance Ledger</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PRIVATE%20%2F%20COMMERCIAL&color=262C36&style=flat-square" alt="Private / Commercial" />
         <img src="https://img.shields.io/static/v1?label=&message=FLUTTER&color=262C36&style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
@@ -95,7 +95,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Lykablyat/openadisyon">Open Adisyon</a></h3>
+      <h3><a href="https://github.com/byLedger/openadisyon">Open Adisyon</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PUBLIC&color=E86A17&style=flat-square" alt="Public" />
         <img src="https://img.shields.io/static/v1?label=&message=KOTLIN&color=262C36&style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -105,7 +105,7 @@
       <p>Local-network restaurant POS and tab management system built in Kotlin Multiplatform (Compose) for Android and Desktop JVM.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Lykablyat/aetherium-rust-ui">Aetherium Rust UI</a></h3>
+      <h3><a href="https://github.com/byLedger/aetherium-rust-ui">Aetherium Rust UI</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PUBLIC&color=E86A17&style=flat-square" alt="Public" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -117,7 +117,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Lykablyat/thescribesledger">The Scribe's Ledger</a></h3>
+      <h3><a href="https://github.com/byLedger/thescribesledger">The Scribe's Ledger</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PUBLIC&color=E86A17&style=flat-square" alt="Public" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -126,7 +126,7 @@
       <p>Native Rust desktop novel-writing application with chapter/scene organization, rich text spans, and manuscript compilation.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://lykablyat.github.io/ledger.dev">Operation Marvin</a></h3>
+      <h3><a href="https://byledger.github.io/ledger.dev">Operation Marvin</a></h3>
       <p>
         <img src="https://img.shields.io/static/v1?label=&message=PRIVATE&color=262C36&style=flat-square" alt="Private" />
         <img src="https://img.shields.io/static/v1?label=&message=RUST&color=262C36&style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -182,7 +182,7 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Lykablyat&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=E86A17&icon_color=E86A17&text_color=C9D1D9&border_color=262C36" alt="GitHub Stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lykablyat&layout=compact&count_private=true&include_all_commits=true&show_icons=true&bg_color=0D1117&title_color=E86A17&icon_color=E86A17&text_color=C9D1D9&border_color=262C36" alt="Top Languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=byLedger&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=E86A17&icon_color=E86A17&text_color=C9D1D9&border_color=262C36" alt="GitHub Stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byLedger&layout=compact&count_private=true&include_all_commits=true&show_icons=true&bg_color=0D1117&title_color=E86A17&icon_color=E86A17&text_color=C9D1D9&border_color=262C36" alt="Top Languages" />
 
 </div>
